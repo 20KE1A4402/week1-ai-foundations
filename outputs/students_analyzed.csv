@@ -1,0 +1,11 @@
+Name,Age,Subject,Marks,Attendance,Grade,Status,Marks_Normalized
+Divya,21,Math,96,95,A,Pass,1.0
+Sneha,22,Math,94,98,A,Pass,0.951
+Akash,20,Math,91,92,A,Pass,0.878
+Meena,21,Math,88,90,B,Pass,0.805
+Priya,21,Math,87,88,B,Pass,0.78
+Vikram,21,Math,85,80,B,Pass,0.732
+Rahul,20,Math,78,75,C,Pass,0.561
+Anjali,20,Math,72,70,C,Pass,0.415
+Kiran,22,Math,65,68,D,Pass,0.244
+Arjun,20,Math,55,60,F,Pass,0.0
